@@ -266,7 +266,7 @@ backups):
 ```json
 {
   "format_version": 2,
-  "app_version": "1.10.0",
+  "app_version": "1.11.0",
   "exported_at": "2026-11-26T12:34:56+00:00",
   "count": 135,
   "settings": { "fuzzy_threshold": 60, "skip_folders": ["Windows", "..."] },

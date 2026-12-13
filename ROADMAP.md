@@ -6,7 +6,7 @@
 >
 > Status legend: **🔍 exploring** · **📋 planned** · **🚧 in progress** · **✅ done**
 
-## Current state (v1.10.0)
+## Current state (v1.11.0)
 
 - ✅ Game detection without false positives or duplicates (2026-11-26) —
   folders are classified as container / game / grouping / no evidence;
@@ -332,6 +332,12 @@ The functional core is solid; these make the app feel professional.
 
 A chronological record of significant product decisions. Add new entries at
 the top so the most recent context is first.
+
+### 2026-12-13 — Release v1.11.0
+
+Version 1.11.0 adds Nintendo Switch 2 (`.nup`) detection. Tag `v1.11.0`
+triggers the release workflow (Windows portable zip
+`PlayCache-v1.11.0-windows-portable.zip` + Linux AppImage).
 
 ### 2026-12-13 — Detect Nintendo Switch 2 games (.nup)
 
