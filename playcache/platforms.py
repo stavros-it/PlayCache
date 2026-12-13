@@ -34,6 +34,7 @@ PC_MOD = "PC (Mod)"
 ANDROID = "ANDROID"
 CONSOLE = "CONSOLE"
 SWITCH = "SWITCH"
+SWITCH2 = "SWITCH 2"
 
 PC_PLATFORMS = frozenset({PC, PC_LINUX, PC_FAN_PORT, PC_MOD})
 
@@ -41,6 +42,7 @@ WEAK_PC = "PC?"
 
 ROM_EXTENSIONS: dict[str, str] = {
     ".nsp": SWITCH, ".nsz": SWITCH, ".xci": SWITCH, ".xcz": SWITCH,
+    ".nup": SWITCH2,
     ".nds": "NDS",
     ".3ds": "3DS", ".cia": "3DS", ".cci": "3DS", ".cxi": "3DS",
     ".gba": "GBA", ".gbc": "GBC", ".gb": "GB",
@@ -73,6 +75,7 @@ PC_BINARY_EXTENSIONS = frozenset({".exe", ".dll", ".msi", ".doi"})
 LINUX_BINARY_EXTENSIONS = frozenset({".sh", ".appimage", ".x86_64", ".x86", ".deb", ".rpm"})
 
 _SYSTEM_ALIASES: dict[str, tuple[str, ...]] = {
+    SWITCH2: ("switch 2", "switch2", "ns2"),
     SWITCH: ("switch", "nsw"),
     "WII U": ("wii u", "wiiu"),
     "WII": ("wii",),
@@ -229,7 +232,7 @@ def name_hint(name: str) -> str | None:
     return None
 
 
-_SYSTEM_PREFIX_RE = re.compile(r"^([A-Z0-9]{2,}(?: (?:U|360|ONE|VITA|CD))?)[\s_-]+(?=\S{2})")
+_SYSTEM_PREFIX_RE = re.compile(r"^([A-Z0-9]{2,}(?: (?:U|360|ONE|VITA|CD|2))?)[\s_-]+(?=\S{2})")
 _SCENE_RE = re.compile(r"^(\S+\.\S+)-[A-Za-z0-9]+$")
 _SCENE_REGION_TOKENS = frozenset({"pal", "ntsc", "usa", "eur", "jpn", "multi", "multi5"})
 

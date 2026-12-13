@@ -76,7 +76,7 @@ a statistics dashboard. Runs on <strong>Windows</strong> and <strong>Linux</stro
 - **Detail panel** — cover image, all metadata, YouTube gameplay search,
   inline-editable fields
 - **Platform detection** — PC, PC (Linux), PC (Fan Port), Android and
-  consoles (Switch, PS1/PS2/PSP/PS3, GameCube, Wii, N64, SNES, ...) from file
+  consoles (Switch, Switch 2, PS1/PS2/PSP/PS3, GameCube, Wii, N64, SNES, ...) from file
   contents (ROM/APK extensions, disc headers, zip contents), archive names
   (`GAMECUBE Super Mario Sunshine.7z`, `Game.NSW-GROUP.rar`,
   `Game-Windows-x64.7z`) and folder names (`PS2`, `[Switch]`, `Linux Games`,
@@ -320,7 +320,7 @@ playcache/
     duplicates_dialog.py  # fuzzy duplicate finder + resolver
 run.pyw                   # GUI entry point (no console, maximized)
 run.py                    # Console entry point (same app, maximized)
-tests/                    # pytest suite (549 tests)
+tests/                    # pytest suite (553 tests)
 ```
 
 ## Testing

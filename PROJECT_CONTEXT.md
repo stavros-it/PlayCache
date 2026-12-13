@@ -81,7 +81,7 @@ produced in collaboration with AI assistants and reviewed by the author.
 | Fuzzy matching | stdlib `difflib.SequenceMatcher` | No extra deps |
 | Image loading | `QNetworkAccessManager` | Async, non-blocking, disk-cached |
 | Icon generation | `QPainter` + `Pillow` | Multi-resolution `.ico` (16–256px) |
-| Testing | `pytest` | 549 tests, all use mocked API responses (no network) |
+| Testing | `pytest` | 553 tests, all use mocked API responses (no network) |
 | Linting | `ruff` | All source + tests are ruff-clean |
 
 ### Runtime dependencies (`requirements.txt`)
@@ -150,7 +150,7 @@ PlayCache/
     ├── conftest.py                   # QT_QPA_PLATFORM=offscreen + session qapp fixture + autouse fixture that closes/deletes top-level widgets after every test
     ├── test_textutils.py             # 44 tests (colon rule, scrub_query, ratings, truncate)
     ├── test_folder_scanner.py        # 189 tests (smart detection, archives, installers, category folders, dedupe, platform variants, archive-name platforms)
-    ├── test_platforms.py             # 78 tests (path hints, name hints, extensions, disc headers, zip peeking, combine/resolve)
+    ├── test_platforms.py             # 82 tests (path hints, name hints, extensions, disc headers, zip peeking, combine/resolve)
     ├── test_platform_duplicates.py   # 12 tests (platform-aware purge / Find Duplicates / conflicts / TGDB, Platform filter)
     ├── test_db.py                    # 21 tests (upsert_many atomicity + NOCASE view + int coercion)
     ├── test_cataloger_integration.py # 5 end-to-end tests (mocked APIs + merge)
@@ -520,7 +520,7 @@ git push --tags
 
 - **Platform detection (2026-11-26, v1.9.0)** — `platforms.py` decides PC
   vs console vs Android per entry. Content verdicts come from extensions
-  (`.nsp`/`.xci` -> `SWITCH`, `.sfc` -> `SNES`, `.apk` -> `ANDROID`, `.chd` ->
+  (`.nsp`/`.xci` -> `SWITCH`, `.nup` -> `SWITCH 2`, `.sfc` -> `SNES`, `.apk` -> `ANDROID`, `.chd` ->
   `CONSOLE`, ...), disc headers read from the first ~40 KB (plus a few
   seeks for Xbox and PS2 `SYSTEM.CNF`), and zip member names (no
   extraction). `.7z`/`.rar` contents are never read: their platform comes

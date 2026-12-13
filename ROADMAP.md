@@ -333,6 +333,13 @@ The functional core is solid; these make the app feel professional.
 A chronological record of significant product decisions. Add new entries at
 the top so the most recent context is first.
 
+### 2026-12-13 — Detect Nintendo Switch 2 games (.nup)
+
+`.nup` files now map to a new `SWITCH 2` platform. Folder names `Switch 2`,
+`Switch2`, `NS2` (and `Nintendo Switch 2`) and name prefixes such as
+`SWITCH 2 Mario Kart World.7z` resolve to `SWITCH 2`. The Switch 2 aliases are
+exact-phrase matches, so plain `Switch` folders keep mapping to `SWITCH`.
+
 ### 2026-11-26 — Release v1.10.0
 
 Version 1.10.0 adds full backups (catalog + covers + settings in one
